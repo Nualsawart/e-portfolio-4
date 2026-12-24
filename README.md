@@ -1,21 +1,20 @@
-# E-Portfolio — นางสาวนวลสวาสดิ์ มณีมัย
+# E-Portfolio นาย1
+เว็บไซต์ HTML CSS JavaScript ไม่ใช้ฐานข้อมูล
 
 ## เปิดใช้งาน
-แตก ZIP แล้วเปิด index.html ในเบราว์เซอร์ ไม่ต้องติดตั้งโปรแกรมเพิ่มเติม ฟอนต์ Prompt โหลดจาก Google Fonts เมื่อออนไลน์ หากออฟไลน์จะใช้ฟอนต์สำรอง
+แตก ZIP แล้วเปิด index.html ด้วยเบราว์เซอร์
 
-## เผยแพร่บน GitHub Pages
-1. สร้าง repository แบบ Public เช่น e-portfolio
-2. อัปโหลดไฟล์ index.html, style.css, script.js, README.md และโฟลเดอร์ assets ไว้ที่ root ของ repository (ไม่ใช่ไฟล์ ZIP)
-3. เข้า Settings > Pages > Build and deployment > Deploy from a branch
-4. เลือก main และ / (root) แล้ว Save
-5. รอระบบเผยแพร่และเปิด URL ที่แสดงในหน้า Pages
+## GitHub Pages
+1. สร้าง repository แบบ Public บน GitHub
+2. อัปโหลด index.html, style.css, script.js, README.md และ assets ทั้งโฟลเดอร์ไว้ที่ root ของ repository แล้ว Commit
+3. Settings > Pages > Deploy from a branch > main > /(root) > Save
+4. เปิด URL ที่ GitHub Pages แสดงเมื่อเผยแพร่สำเร็จ
 
-## แก้ไขข้อมูล
-- index.html: ข้อความ ประวัติ ผลงาน กิจกรรม และช่องทางติดต่อ
-- style.css: สีและรูปแบบ (ตัวแปรสีอยู่ที่ :root)
-- script.js: เมนูมือถือและ animation
-- assets/profile.webp: รูปโปรไฟล์ เปลี่ยนไฟล์หรือแก้ src ใน HTML
-- assets/*.svg: ภาพประกอบโครงงานตัวอย่าง ไม่ใช่ภาพหลักฐานผลงานจริง
-- เปลี่ยนข้อความ GitHub ที่รอเพิ่มลิงก์เป็นแท็ก <a href="https://github.com/USERNAME/REPOSITORY">ดูโค้ด GitHub</a> โดยใช้ URL จริง
+## แก้ไข
+- index.html: ชื่อ ประวัติ การศึกษา กิจกรรม เกียรติบัตร ติดต่อ และคำแนะนำตัว
+- script.js: รายการโครงงาน รูปภาพและ URL GitHub จริง
+- style.css: สี ฟอนต์ และการจัดวาง
+- assets/profile.webp: รูปโปรไฟล์ที่แนบมา; หากเปลี่ยนนามสกุลให้แก้ src ใน index.html ด้วย
+- assets/*.svg: ภาพประกอบโครงงานตัวอย่าง ไม่ใช่ภาพผลงานจริง
 
-ตรวจสอบและแทนที่ข้อมูลตัวอย่างทั้งหมดก่อนส่งสมัครมหาวิทยาลัย และขออนุญาตเจ้าของภาพก่อนเผยแพร่ ไม่ควรใส่เลขบัตรประชาชน ที่อยู่ เบอร์โทรส่วนตัว หรือเอกสารที่มีข้อมูลละเอียดอ่อน
+ข้อมูลที่ยังไม่ได้ระบุเป็นตัวอย่าง ต้องเปลี่ยนเป็นข้อมูลจริงก่อนสมัครมหาวิทยาลัย ลิงก์ GitHub เป็นหน้าแรกตัวอย่างเท่านั้น ตรวจสอบสิทธิ์ในการเผยแพร่ภาพก่อนเปิดเว็บสาธารณะ ฟอนต์ Prompt โหลดจาก Google Fonts เมื่อออนไลน์ หากออฟไลน์จะใช้ฟอนต์ระบบแทน
